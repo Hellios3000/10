@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://proclean-kyiv.ua/sitemap.xml
